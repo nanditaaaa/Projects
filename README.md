@@ -62,10 +62,4 @@ jupyter notebook notebooks/fraud_detection.ipynb
 * scikit-learn
 * Matplotlib, Seaborn
 
----
 
-✍️ Author: [Your Name](https://github.com/<your-username>)
-
----
-
-Would you like me to also prepare the **requirements.txt** file (so you can directly upload it with the repo)?
